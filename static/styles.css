@@ -1,0 +1,112 @@
+body {
+    font-family: Arial, sans-serif;
+    background: url('fondo5.jpg') no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+.container {
+    width: 600px;
+    margin: 20px;
+    background-color: rgba(255, 255, 255, 0.9); /* Fondo blanco semi-transparente */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+.container:hover {
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.container-header h1 {
+    text-align: center;
+    margin-top: 0;
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+.container-form label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.container-form input[type="date"],
+.container-form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+.container-form input[type="date"]:focus,
+.container-form select:focus {
+    border-color: #4CAF50;
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.radio-group label {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    color: #555;
+}
+
+.radio-group input[type="radio"] {
+    margin-right: 10px;
+}
+
+.container-form button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.container-form button:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
+
+.container-footer {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#progressContainer {
+    width: 100%;
+    background-color: #f3f3f3;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    display: none;
+}
+
+#progressBar {
+    width: 0;
+    height: 30px;
+    background-color: #4CAF50;
+    text-align: center;
+    line-height: 30px;
+    color: white;
+    border-radius: 10px;
+    transition: width 1s ease;
+}

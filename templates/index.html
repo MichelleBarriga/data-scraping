@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Extracción de Noticias</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="container">
+    <div class="container-header">
+      <h1>Extracción de Noticias</h1>
+    </div>
+    <div class="container-form">
+      <form id="formulario" method="post">
+        <label for="start_date">Fecha de inicio (MM-DD-YYYY):</label>
+        <input type="date" id="start_date" name="start_date" required>
+        <br>
+        <label for="end_date">Fecha de fin (MM-DD-YYYY):</label>
+        <input type="date" id="end_date" name="end_date" required>
+        <br>
+        <label>Seleccione el periódico:
+        </label>
+        <div class="radio-group">
+            <label><input type="radio" name="newspaper" value="opinion" required> Opinion</label>
+            <label><input type="radio" name="newspaper" value="eldeber"> El Deber</label>
+            <label><input type="radio" name="newspaper" value="lostiempos"> Los Tiempos</label>
+            <label><input type="radio" name="newspaper" value="eldiario"> El Diario</label>
+            <label><input type="radio" name="newspaper" value="elmundo"> El Mundo</label>
+            <label><input type="radio" name="newspaper" value="todos"> Todos</label>
+        </div>
+        <br>
+        <button id="extraerBtn" type="submit">Extraer Noticias</button>
+      </form>
+    </div>
+    <br>
+    <div class="container-footer">
+      <div id="progressContainer">
+        <div id="progressBar">0%</div>
+    </div>
+    <br>
+    <div id="status"></div>
+    </div>
+  </div>
+    
+    <script type="text/javascript" src="{{ url_for('static', filename='scripts.js') }}"></script>
+</body>
+</html>
